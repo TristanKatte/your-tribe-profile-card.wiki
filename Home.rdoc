@@ -1,0 +1,6 @@
+Css Basics
+
+Bij de deeltaak van Css basics heb ik 2 breakdownschetsen gemaakt met welke html elementen er in verwerkt zitten en welke css properties ik bij deze elementen ga gebruiken.
+![20230907_180359](https://github.com/TristanKatte/your-tribe-profile-card/assets/134813224/2741b343-0a82-42e1-88b5-e23357afd822)
+![20230907_180342](https://github.com/TristanKatte/your-tribe-profile-card/assets/134813224/6a6ddc18-a9c7-4f1a-aa85-7f177b8d6930)
+(Dit waren eerdere schetsen, het uiteindelijke ontwerp is aangepast naar latere schetsen)
