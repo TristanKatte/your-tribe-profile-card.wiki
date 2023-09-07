@@ -11,3 +11,7 @@ De vierde schets is onderdeel van een 2-delig ontwerp. Hierbij heb ik gebruik ge
 De vijfde schets Heeft mijn initialen en een foto van mij. Hierbij is er weinig witruimte beschikbaar. Qua contrast is de tekst licht op een donkere achtergrond en heeft de foto een border.
 
 De zesde schets is ook bedoeld voor mobiel formaat, maar heeft een kop en een border bovenaan staan. Na de border komt de tekstuele content op een donkere achtergrond. De kop heeft een omgekeerd contrast dan de main content.
+
+De zevende schets heeft qua contrast enkel mijn eigen achtergrond en logo en is gecentreerd op grote schermen. Enkel in de hoeken is er minder witruimte dan in het midden van het ontwerp. Bij dit ontwerp had ik de bedoeling dat als je over een hoek hovert, de tekst ietsje groter wordt. Hierbij is de belangrijke informatie bovenaan gepositioneerd en de mindere belangrijke onderaan het ontwerp.
+
+Tot slot heeft mijn laatste schets een 50/50 verdeling over het gehele ontwerp. Hierbij valt de foto als eerst op, gevolg door de kop en gaat de informatie van belangrijk naar minder belangrijk. De kleur van de tekst is wit op een donkere achtergrond en is er genoeg witruimte tussen de foto en tekst. 
